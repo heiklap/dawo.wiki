@@ -1,0 +1,1 @@
+Planning elegant connection and relative system for dawo objects
